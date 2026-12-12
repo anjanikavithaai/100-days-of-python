@@ -1,7 +1,10 @@
-print("Welcome to the rollercoaster!")
-height = int(input("What is your height in cm? "))
+english_score = int(input("what is your english score"))
+math_score = int(input("What is your math score"))
 
-if height >= 120:
-    print("You can ride the rollercoaster")
-else:
-    print("Sorry you have to grow taller before you can ride.")
+if english_score >=90:
+    if math_score >= 90:
+        print("you are good at everything")
+    else:
+        print("you are good at english")
+if math_score >=90:
+    print("you are good at math")
