@@ -1,1 +1,5 @@
-len("Hello")
+print(type(len("Hello")))
+print(type("Anjani"))
+print(type(12))
+print(type(12.989))
+print(type(False))
